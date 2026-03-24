@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "title": "2026 Luxury Interior Trends",
+    "category": "Trends",
+    "image": "/LuxuryInteriorTrends.jfif",
+    "excerpt": "Dark, moody interiors are taking over high-end residential design. Here's how to incorporate them.",
+    "date": "March 15, 2026",
+    "content": "The era of pure white minimalism is evolving. In 2026, we are seeing a strong pivot towards 'enveloping' spaces—rooms painted in rich, dark hues like charcoal, deepest navy, and forest green. Our latest collection responds to this with ebonized woods and deep velvet upholstery that command attention within these moody environments."
+  },
+  {
+    "id": 2,
+    "title": "The Art of Selecting African Hardwoods",
+    "category": "Materials",
+    "image": "/wood.jfif",
+    "excerpt": "Why species like Iroko and Mahogany remain the gold standard for heirloom furniture.",
+    "date": "February 28, 2026",
+    "content": "Nigerian craftsmanship is deeply tied to our incredible natural resources. Iroko, often called 'African Teak', offers unparalleled durability and a golden-brown hue that deepens beautifully over time. African Mahogany provides the tight grain and rich reddish-brown tones synonymous with traditional luxury."
+  },
+  {
+    "id": 4,
+    "title": "Case Study: The Ikoyi Penthouse",
+    "category": "Case Studies",
+    "image": "https://images.unsplash.com/photo-1600607686527-6fb886090705?w=800&q=80",
+    "excerpt": "A deep dive into our most comprehensive residential fit-out of the year.",
+    "date": "January 22, 2026",
+    "content": "When presented with the sprawling 600sqm floorplan overlooking the Lagos lagoon, our design team knew only a bespoke approach would suffice. We engineered custom 4-meter sofas to anchor the massive living space, utilizing Italian leathers tested for the specific humidity of the coastal environment."
+  },
+  {
+    "id": 5,
+    "title": "Metal Meets Wood: The Marriage of Materials",
+    "category": "Design",
+    "image": "https://images.unsplash.com/photo-1563298723-dcfebaa392e3?w=800&q=80",
+    "excerpt": "Balancing the warmth of timber with the sleekness of brass and steel.",
+    "date": "January 05, 2026",
+    "content": "The tension between organic and industrial materials creates the most compelling furniture. Our new 'Silhouette' line explores this by suspending heavy, organic wood volumes within razor-thin brass frameworks, requiring extreme precision from our metalworkers and carpenters alike."
+  },
+  {
+    "id": 6,
+    "title": "Lighting as Furniture",
+    "category": "Trends",
+    "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=800&q=80",
+    "excerpt": "Why your lighting fixtures should be treated with the same reverence as your seating.",
+    "date": "December 18, 2025",
+    "content": "Integrated lighting is becoming indistinguishable from the furniture itself. We are increasingly embedding invisible LED arrays into the undersides of our dining tables and shelving units, casting the perfect ambient glow without a visible source."
+  },
+  {
+    "id": 7,
+    "title": "The Meaning of 'Bespoke'",
+    "category": "Process",
+    "image": "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?w=800&q=80",
+    "excerpt": "Understanding the difference between custom and true made-to-measure furniture.",
+    "date": "December 02, 2025",
+    "content": "'Custom' often just means choosing a fabric on a pre-existing frame. 'Bespoke', which is what we do, means starting with a blank sheet of paper. We measure the client's body for perfect ergonomic pitch, we analyze the specific light of the room the piece will live in."
+  },
+  {
+    "id": 8,
+    "title": "Preserving Nigerian Craftsmanship",
+    "category": "Culture",
+    "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&q=80",
+    "excerpt": "Our apprenticeship program and the future of manual arts in West Africa.",
+    "date": "November 15, 2025",
+    "content": "Master carpentry is an orally transmitted art. To ensure its survival, Furniture Co. takes on five apprentices annually. They spend three years learning hand-tooling techniques before ever touching a computer-controlled machine."
+  }
+]

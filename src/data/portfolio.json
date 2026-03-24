@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "The Hero Collection",
+    "image": "/hero.jfif",
+    "category": "Residential",
+    "desc": "A masterclass in modern dark aesthetics. This Victoria Island penthouse features our bespoke charcoal leather seating and ebonized oak paneling.",
+    "materials": ["Charcoal Leather", "Ebonized Oak", "Brushed Brass"],
+    "story": "The client requested a sanctuary above the city. We used dark tones to create intimacy, contrasting with precise lighting to highlight the textures of the rich Nigerian hardwoods."
+  },
+  {
+    "id": 2,
+    "title": "Ucane Executive Suite",
+    "image": "/exclusive.jfif",
+    "category": "Commercial",
+    "desc": "Redefining the C-suite with authority and elegance. A complete fit-out including custom conference tables and ergonomic yet luxurious seating.",
+    "materials": ["Walnut Burl", "Premium Aniline Leather", "Smoked Glass"],
+    "story": "Designed for a top Lagos financial firm, this suite balances the gravity of their work with an uncompromising commitment to comfort and aesthetic superiority."
+  },
+  {
+    "id": 3,
+    "title": "Warm Minimalist Villa",
+    "image": "/villa.jfif",
+    "category": "Residential",
+    "desc": "Finding warmth in minimalism. This Ikoyi villa features our signature monolithic dining tables and seamless built-in cabinetry.",
+    "materials": ["Light Oak", "Travertine", "Linen"],
+    "story": "The challenge was maintaining a minimalist ethos without the space feeling sterile. The natural variations in the custom oak pieces brought life to the sharp architectural lines."
+  },
+  {
+    "id": 4,
+    "title": "Chic Boutique Hotel",
+    "image": "/hotel.jfif",
+    "category": "Commercial",
+    "desc": "A complete lobby and lounge furnishing for a new luxury boutique hotel. Focus on high-durability yet stunningly elegant materials.",
+    "materials": ["Performance Velvet", "Brass", "Marble"],
+    "story": "High traffic demands robust materials, but luxury demands beauty. We engineered internal structures for heavy commercial use while wrapping them in delicate-feeling, high-performance textiles."
+  },
+  {
+    "id": 5,
+    "title": "Lekki Phase 1 Estate",
+    "image": "/lekki.jfif",
+    "category": "Residential",
+    "desc": "A sprawling family estate entirely furnished with custom-designed pieces tailored exactly to the architecture.",
+    "materials": ["Mahogany", "Silk", "Bronze"],
+    "story": "A three-year project from concept to installation. Every piece was scaled specifically for the massive volumes of the rooms."
+  },
+  {
+    "id": 6,
+    "title": "Gilt Restaurant",
+    "image": "gilt.jfif",
+    "category": "Commercial",
+    "desc": "Bespoke booth seating, barstools, and intimate dining tables for a premier dining destination.",
+    "materials": ["Midnight Blue Velvet", "Gold Leaf", "Dark Ash"],
+    "story": "The restaurant's lighting was designed specifically to highlight the gold accents built into our custom dining tables and chairs."
+  },
+  {
+    "id": 7,
+    "title": "Modernist Loft",
+    "image": "/loft.jfif",
+    "category": "Residential",
+    "desc": "Industrial meets luxury in this open-plan loft. Featuring oversized modular seating and steel-framed storage.",
+    "materials": ["Raw Steel", "Distressed Leather", "Concrete"],
+    "story": "We embraced the industrial shell of the building, creating furniture that felt both sophisticated and slightly raw."
+  },
+  {
+    "id": 9,
+    "title": "Coastal Retreat",
+    "image": "/retreat.jfif",
+    "category": "Residential",
+    "desc": "A beachside property focusing on light tones, breathable fabrics, and weather-resistant luxury.",
+    "materials": ["Teak", "Outdoor Linen", "Rattan"],
+    "story": "Translating our luxury aesthetic to a more relaxed, coastal environment without losing our signature refinement."
+  },
+  {
+    "id": 10,
+    "title": "Tech HQ Lounge",
+    "image": "/lounge.jfif",
+    "category": "Commercial",
+    "desc": "Breakout spaces and informal meeting areas for a leading tech company. Focus on ergonomics and collaboration.",
+    "materials": ["Wool Blend", "Plywood", "Aluminum"],
+    "story": "Creating spaces that encourage creative collisions, using modular pieces that can be endlessly reconfigured."
+  },
+  {
+    "id": 11,
+    "title": "Heritage Restoration",
+    "image": "/heritage.jfif",
+    "category": "Residential",
+    "desc": "Sympathetic modern additions to a historic property. Blending antique forms with contemporary comfort.",
+    "materials": ["Aged Oak", "Velvet", "Antiqued Brass"],
+    "story": "Our challenge was creating pieces that felt like they had always been there, yet offered 21st-century comfort."
+  },
+  {
+    "id": 12,
+    "title": "Maitama Mansion",
+    "image": "https://images.unsplash.com/photo-1600210491369-e753d80a41f3?w=1200&q=80",
+    "category": "Residential",
+    "desc": "The pinnacle of opulent living in Abuja. Grand scale, exquisite detailing, and the finest materials available globally.",
+    "materials": ["Macassar Ebony", "Silk Damask", "24k Gold Plating"],
+    "story": "A project of zero compromises. We sourced materials from five continents to execute the designer's extraordinary vision."
+  }
+]

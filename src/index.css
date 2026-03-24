@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-gray-200;
+  }
+}
+
+/* Custom Scrollbar for Luxury Vibe */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* React Responsive Modal Dark Theme Overrides */
+.react-responsive-modal-modal {
+  background: #1a1a1a !important;
+  border: 1px solid #333;
+  color: white;
+  border-radius: 0.75rem;
+}
+.react-responsive-modal-closeButton svg path {
+  fill: #D4AF37;
+}

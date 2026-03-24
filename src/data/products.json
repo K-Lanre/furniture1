@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "Hero Sofa",
+    "category": "Sofas",
+    "images": ["/sofa.jfif"],
+    "materials": "Italian Leather, Teak Wood",
+    "specs": "L: 220cm W: 95cm H: 85cm",
+    "leadTime": "6-8 Weeks"
+  },
+  {
+    "id": 2,
+    "name": "Ucane Lounge",
+    "category": "Chairs",
+    "images": ["/uncanechair.jfif"],
+    "materials": "Velvet, Mahogany",
+    "specs": "L: 85cm W: 80cm H: 90cm",
+    "leadTime": "4-6 Weeks"
+  },
+  {
+    "id": 3,
+    "name": "Warm Dining Table",
+    "category": "Tables",
+    "images": ["/warmdiningset.jfif"],
+    "materials": "Walnut, Brass",
+    "specs": "L: 240cm W: 100cm H: 76cm",
+    "leadTime": "8-10 Weeks"
+  },
+  {
+    "id": 4,
+    "name": "Chic Bed Frame",
+    "category": "Beds",
+    "images": ["/chicbedframe.jfif"],
+    "materials": "Oak, Linen Blend",
+    "specs": "King Size",
+    "leadTime": "8-10 Weeks"
+  },
+  {
+    "id": 5,
+    "name": "Preartd Console",
+    "category": "Tables",
+    "images": ["/preartdconsole.jfif"],
+    "materials": "Marble, Rosewood",
+    "specs": "L: 120cm W: 40cm H: 80cm",
+    "leadTime": "6-8 Weeks"
+  },
+  {
+    "id": 6,
+    "name": "Velour Sectional",
+    "category": "Sofas",
+    "images": ["/VelourSectional.jfif"],
+    "materials": "Boucle, Stainless Steel",
+    "specs": "L: 300cm W: 160cm H: 80cm",
+    "leadTime": "10-12 Weeks"
+  },
+  {
+    "id": 7,
+    "name": "Ebony Sideboard",
+    "category": "Accessories",
+    "images": ["/EbonySideboard.jfif"],
+    "materials": "Black Ash, Gold Hardware",
+    "specs": "L: 180cm W: 45cm H: 75cm",
+    "leadTime": "8-10 Weeks"
+  },
+  {
+    "id": 8,
+    "name": "Regal Armchair",
+    "category": "Chairs",
+    "images": ["/RegalArmchair.jfif"],
+    "materials": "Full Grain Leather, Teak",
+    "specs": "L: 90cm W: 90cm H: 95cm",
+    "leadTime": "6-8 Weeks"
+  },
+  {
+    "id": 9,
+    "name": "Silhouette End Table",
+    "category": "Tables",
+    "images": ["/SilhouetteEndTable.jfif"],
+    "materials": "Tempered Glass, Bronze",
+    "specs": "D: 50cm H: 55cm",
+    "leadTime": "4-6 Weeks"
+  },
+  {
+    "id": 10,
+    "name": "Oasis Canopy Bed",
+    "category": "Beds",
+    "images": ["/OasisCanopyBed.jfif"],
+    "materials": "Solid Mahogany",
+    "specs": "Super King Size",
+    "leadTime": "10-12 Weeks"
+  },
+  {
+    "id": 11,
+    "name": "Aura Pendant Light",
+    "category": "Accessories",
+    "images": ["/Aura Pendant Light.jfif"],
+    "materials": "Blown Glass, Brass",
+    "specs": "D: 30cm H: 40cm",
+    "leadTime": "2-4 Weeks"
+  },
+  {
+    "id": 12,
+    "name": "Lumina Floor Lamp",
+    "category": "Accessories",
+    "images": ["/Lumina Floor Lamp.jfif"],
+    "materials": "Matte Black Steel, Marble",
+    "specs": "H: 160cm",
+    "leadTime": "2-4 Weeks"
+  },
+  {
+    "id": 13,
+    "name": "Monarch Dining Chair",
+    "category": "Chairs",
+    "images": ["/MonarchDiningChair.jfif"],
+    "materials": "Velvet, Oak",
+    "specs": "L: 50cm W: 55cm H: 90cm",
+    "leadTime": "4-6 Weeks"
+  },
+  {
+    "id": 14,
+    "name": "Zenith Coffee Table",
+    "category": "Tables",
+    "images": ["/ZenithCoffeeTable.jpg"],
+    "materials": "Reclaimed Wood, Iron",
+    "specs": "L: 120cm W: 120cm H: 40cm",
+    "leadTime": "6-8 Weeks"
+  },
+  {
+    "id": 15,
+    "name": "Cloud 9 Mattress",
+    "category": "Beds",
+    "images": ["/Cloud9Mattress.jfif"],
+    "materials": "Memory Foam, Organic Cotton",
+    "specs": "Queen/King/Super King",
+    "leadTime": "2-4 Weeks"
+  }
+]
