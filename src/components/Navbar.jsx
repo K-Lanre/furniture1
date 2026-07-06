@@ -36,10 +36,14 @@ export default function Navbar() {
   return (
     <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-black/95 backdrop-blur-md shadow-lg shadow-black/50 py-4' : 'bg-transparent py-6'}`}>
       <div className="container mx-auto px-6 md:px-12 flex items-center justify-between">
-        
+
         {/* Logo */}
-        <Link to="/" className="text-2xl md:text-3xl font-serif text-gold tracking-widest uppercase drop-shadow-md">
-          Furniture Co.
+        <Link to="/" className="flex items-center">
+          <img
+            src="/logo.png"
+            alt="Furniture Co."
+            className="h-12 w-auto md:h-14"
+          />
         </Link>
 
         {/* Desktop Nav */}
@@ -48,7 +52,7 @@ export default function Navbar() {
             <NavLink
               key={link.name}
               to={link.path}
-              className={({ isActive }) => 
+              className={({ isActive }) =>
                 `text-sm font-medium tracking-wide uppercase transition-colors duration-300 hover:text-yellow-400 hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.8)] ${isActive ? 'text-gold' : 'text-gray-300'}`
               }
             >
@@ -58,7 +62,7 @@ export default function Navbar() {
         </nav>
 
         {/* Mobile menu button */}
-        <button 
+        <button
           onClick={() => setIsOpen(!isOpen)}
           className="lg:hidden text-gold p-2 cursor-pointer focus:outline-none"
         >
@@ -81,7 +85,7 @@ export default function Navbar() {
                 <NavLink
                   key={link.name}
                   to={link.path}
-                  className={({ isActive }) => 
+                  className={({ isActive }) =>
                     `text-lg font-medium tracking-wide uppercase transition-colors ${isActive ? 'text-gold' : 'text-gray-300 hover:text-yellow-400'}`
                   }
                 >
